@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Mama Joy Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><strong>Mama Joy Cuisine</strong></div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="membership.html">Membership</a>
+        </div>
+    </nav>
+
+    <!--Phone - Size navbar-->
+    <nav class="phone-size">
+        <div class="logo"><strong>Mama Joy Cuisine</strong></div>
+        <div class="hamburger" onclick="toggleMenu()"><big>⁞≣</big></div>
+
+        <div class="hamburger-menu" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="membership.html">Membership</a>
+        </div>
+    </nav>
+
+    <section class="section">
+        <header class="page-header">
+            <h1>Our Menu</h1>
+            <p><big>Select a category to explore delicious options</big></p>
+        </header>
+
+        <section class="categories">
+            <div class="category-card">
+                <img src="image/breakfast/akara and pap.jpg" alt="akara and pap">
+
+                <div class="category-info">
+                    <h2>Breakfast</h2>
+                    <a href="breakfast.html" class="btn">View</a>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <img src="image/lunch/jollof rice and chicken.jpg" alt="Jollof rice">
+
+                <div class="category-info">
+                    <h2>Lunch</h2>
+                    <a href="lunch.html" class="btn">View</a>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <img src="image/dinner/egusi and fufu.jpg" alt="egusi">
+
+                <div class="category-info">
+                    <h2>Dinner</h2>
+                    <a href="dinner.html" class="btn">View</a>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <img src="image/protein/lobster.jpg" alt="lobster">
+
+                <div class="category-info">
+                    <h2>Proteins</h2>
+                    <a href="protein.html" class="btn">View</a>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <img src="image/peppersoup/assorted meat pepper soup.jpg" alt="assorted meat pepper soup">
+
+                <div class="category-info">
+                    <h2>Pepper Soups</h2>
+                    <a href="pepper soups.html" class="btn">View</a>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <img src="image/snacks/jam donut.jpg" alt="jam donut">
+
+                <div class="category-info">
+                    <h2>Snacks</h2>
+                    <a href="snacks.html" class="btn">View</a>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <img src="image/drinks/coca-cola product.jpg" alt="coca-cola product">
+
+                <div class="category-info">
+                    <h2>Drinks</h2>
+                    <a href="drinks.html" class="btn">View</a>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <img src="image/breads/vanilla bread.jpg" alt="akara and pap">
+
+                <div class="category-info">
+                    <h2>Breads</h2>
+                    <a href="breads.html" class="btn">View</a>
+                </div>
+            </div>
+        </section>    
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span>Mama Joy Cuisine. All rights reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

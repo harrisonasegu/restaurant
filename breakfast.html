@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakfast Menu - Mama Joy Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><strong>Mama Joy Cuisine</strong></div>
+        <div class="menu">
+            <a href="menu.html"> ◀◀ Back</a>
+        </div>
+    </nav>
+
+    <!--Phone - Size navbar-->
+    <nav class="phone-size">
+        <div class="logo"><strong>Mama Joy Cuisine</strong></div>
+        <div class="hamburger" onclick="toggleMenu()"><big>⁞≣</big></div>
+
+        <div class="hamburger-menu" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="membership.html">Membership</a>
+        </div>
+    </nav>
+    
+    <section class="section">
+        <header class="page-header">
+            <h1>Breakfast Menu</h1>
+            <p><big>Start your day with fresh, energizing meals</big></p>
+        </header>
+
+        <section class="dish-grid">
+            <div class="dish-card">
+                <img src="image/breakfast/pancake.jpg" alt="breakfast">
+                <div class="dish-info">
+                    <h2>Fluffy Pancakes with Syrup</h2>
+                    <p>Fluffy golden pancakes, freshly made and served warm with a drizzle of syrup,
+                        a touch of butter and your choice of sweet toppings
+                    </p>
+                    <div class="price-range">
+                        <span>₦1,500</span>
+                        <button class="order-btn">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="image/breakfast/moi moi with custard.jpg" alt="breakfast">
+                <div class="dish-info">
+                    <h2>Tasty Moi Moi with Creamy Custard</h2>
+                    <p>Steamed bean pudding (Moi Moi) paired with smooth, 
+                        creamy custard for a wholesome and comforting delight
+                    </p>
+                    <div class="price-range">
+                        <span>₦1,000</span>
+                        <button class="order-btn">Order</button>
+                    </div> 
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="image/breakfast/boiled yam and plaintain with scrambled egg.jpg" alt="breakfast">
+                <div class="dish-info">
+                    <h2>Boiled Yam and Ripe PLantain with Scrambled Eggs</h2>
+                    <p>Tender boiled yam and ripe plantain,
+                         served with scrambled eggs for a hearty and satisfying meal
+                    </p>
+                    <div class="price-range">
+                        <span>₦2,000</span>
+                        <button class="order-btn">Order</button>
+                    </div> 
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="image/breakfast/akara and pap.jpg" alt="brakfast">
+                <div class="dish-info">
+                    <h2>Tasty Akara with Pap</h2>
+                    <p>Crispy Akara served with smooth,
+                         warm pap for a classic and comforting Nigerian breakfast 
+                    </p>
+                    <div class="price-range">
+                        <span>₦1,000</span>
+                        <button class="order-btn">Order</button>
+                    </div> 
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="image/breakfast/indomie and boiled egg.jpg" alt="breakfast">
+                <div class="dish-info">
+                    <h2>Veggie Indomie and Boiled Egg</h2>
+                    <p>Deliciously seasoned indomie noodles served hot with 
+                        a perfectly boiled egg fot a quick, tasty, and satisfying meal
+                    </p>
+                    <div class="price-range">
+                        <span>₦1,500</span>
+                        <button class="order-btn">Order</button>
+                    </div> 
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="image/breakfast/fried plantain with fried egg.jpg" alt="breakfast">
+                <div class="dish-info">
+                    <h2>Fried Plantain with Fried Egg</h2>
+                    <p>Golden fried plantain served with perfectly fried eggs
+                        for a simple yet flavorful classic
+                    </p>
+                    <div class="price-range">
+                        <span>₦2,000</span>
+                        <button class="order-btn">Order</button>
+                    </div> 
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span>Mama Joy Cuisine. All rights reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

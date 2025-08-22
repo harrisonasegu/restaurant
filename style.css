@@ -1,0 +1,509 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+ 
+body {
+    line-height: 1.6;
+    background: black;
+    color: #fff;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: gold;
+    color: black;
+    position: relative;
+}
+
+nav .logo {
+    font-size: 1.4rem;
+}
+
+nav .menu a {
+    color: black;
+    text-decoration: none;
+    margin-left: 1rem;
+    font-weight: bold;
+}
+
+nav .menu a:hover {
+    text-decoration: underline;
+}
+
+.phone-size {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.hamburger-menu {
+    display: block;
+}
+
+.main {
+    background: url(main\ background.jpg) center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    padding: 1rem;
+}
+
+.main h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.main p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.main .btn {
+    background: gold;
+    color: black;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main .btn:hover {
+    background: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.info {
+    padding: 3rem 2rem;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.info h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: gold;
+    font-size: 2.5rem;
+}
+
+.info p {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+.dishes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.5rem;
+    row-gap: 2rem;
+    margin: 1rem;
+    margin-top: 1.5rem;
+}
+
+.dish-Box {
+    background: rgb(247, 238, 189);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15) ;
+    text-align: center;
+    padding: 1rem;
+}
+
+.dish-Box img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.8rem;
+}
+
+.dish-Box h4 {
+    margin-bottom: 0.6rem;
+    color: black;
+}
+
+.price-order {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.price {
+    font-weight: bold;
+    color: black;
+}
+
+.order-btn {
+    background: black;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #fff;
+    color: black;
+}
+
+.chef-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background: rgb(247, 238, 189);
+}
+
+.chef-box img {
+    width: 100%;
+    height: 500px;
+    border-radius: 10px;
+}
+
+.chef-info h2 {
+    margin-top: 1rem;
+    margin-bottom: 0.1rem;
+    color: black;
+    text-decoration: underline;
+}
+
+.chef-info p {
+    text-align: left;
+    font-size: 1.5rem;
+    color: black;
+}
+
+.categories {
+    display: grid;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.category-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: gold;
+    border-radius: 2rem;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.category-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-left: 5rem;
+
+}
+
+.category-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.category-card h2 {
+    margin: 3rem 0;
+    color: black;
+    font-size: 3rem;
+}
+
+.category-card .btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background: black;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: bold;
+    margin-right: 5rem;
+    margin-top: 7rem;
+}
+
+.category-card .btn:hover {
+    background: #fff;
+    color: #fff;
+}
+
+.dish-grid {
+    display: grid;
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.dish-card {
+    display: grid;
+    text-align: center;
+    grid-template-columns: 0.75fr 1.25fr;
+    background: gold;
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.dish-card img {
+    width: 100%;
+    height: 340px;
+}
+
+.dish-info {
+    padding: 1rem;
+}
+
+.dish-info h2 {
+    text-align: center;
+    margin: 0.5rem 0;
+    margin-top: 4rem;
+    font-size: 2rem;
+    font-size: bold;
+    color: black;
+}
+
+.dish-info p {
+    font-size: 1.2rem;
+    text-align: center;
+    justify-content: center;
+    color: black;
+}
+
+.price-range {
+    display: grid;
+    grid-template-columns: 100px 80px;
+    gap: 9rem;
+    text-align: center;
+    justify-content: center;
+    margin-top: 2rem;
+    font-size: bold;
+    color: black;
+}
+ 
+.price-range span {
+    font-size: 1.5rem;
+    font-size: bold;
+}
+.section {
+    background: url(section\ background.jpg) left/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+    color: #fff;
+    
+}
+
+.section h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+}
+
+.section p {
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+section a {
+    color: #fff;
+}
+
+.section ul {
+    max-width: 600px;
+    margin: auto;
+    padding: 1rem;
+    margin-bottom: 3rem;
+    list-style: none;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #fff;
+}
+
+form label {
+    display: block;
+    margin-top: 0.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+form input {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.3rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+form h3 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+form button {
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 0.8rem;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #fff;
+}
+
+form select {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.3rem;
+    border: 1px solid black;
+    border-radius: 6px;
+}
+
+footer {
+    background: gold;
+    color: black;
+    padding: 1rem;
+    text-align: center;
+}
+
+footer .footer-grid {
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+footer h3 {
+    margin-bottom: 12px;
+    text-decoration: underline;
+}
+
+footer a {
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+    transition: 0.3s;
+    color: black;
+}
+
+footer a:hover {
+    background: black;
+    color: #fff;
+}
+
+.newsletter input {
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    width: 70%;
+    max-width: 250px;
+    margin-top: 0.5rem;
+}
+
+.newsletter button {
+    padding: 8px 12px;
+    background: black;
+    border: none;
+    border-radius: 4px;
+    margin-left: 5px;
+    margin-top: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+}
+
+.newsletter button:hover {
+    color: black;
+    background: #fff;
+}
+
+@media (max-width:768px) {
+    nav {
+        display: none;
+    }
+
+    .phone-size {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.8rem 1.5rem;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+   .phone-size .hamburger-menu {
+    display: flex;
+    flex-direction: column;
+    background: gold;
+    position: absolute;
+    top: 60px;
+    right: -220px;
+    width: 200px;
+    padding: 1rem;
+    box-shadow: -2px 0 8px rgba(0,0,0,0.2);
+    border-radius: 0 0 0 8px;
+    transition: right 0.3s ease-in-out; 
+    margin-top: 0.5rem;
+   }
+
+   .phone-size .show {
+    right: 0;
+   }
+
+   .phone-size .hamburger-menu a {
+    display: grid;
+    margin: 0.5rem 0.8rem 0 0;
+    padding: 0.5rem 0;
+    color: #fff;
+    background: black;
+    border-radius: 1rem;
+    text-align: center;
+    text-decoration: none;
+   }
+
+   .main h1 {
+    font-size: 2rem;
+   }
+
+   .main p {
+    font-size: 1.5rem;
+   }
+
+   .chef-grid {
+    grid-template-columns: 1fr;
+   }
+
+}

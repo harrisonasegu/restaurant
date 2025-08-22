@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama Joy - Membership</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><strong>Mama Joy Cuisine</strong></div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="membership.html">Membership</a>
+        </div>
+    </nav>
+
+    <!--Phone - Size navbar-->
+    <nav class="phone-size">
+        <div class="logo"><strong>Mama Joy Cuisine</strong></div>
+        <div class="hamburger" onclick="toggleMenu()"><big>⁞≣</big></div>
+
+        <div class="hamburger-menu" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="membership.html">Membership</a>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h1>Join Our Membership Program</h1>
+        <p>Become a Mama Joy Cuisine member and enjoy exclusive perks</p>
+        <ul>
+            <li>✅ 10% discount on all orders</li>
+            <li>✅ Priority reservations</li>
+            <li>✅ Free birtyday meal</li>
+            <li>✅ Access to members-only events</li>
+        </ul>
+    
+
+        <form>
+            <h3><strong>Membership Sign Up</strong></h3>
+
+            <label>Full Name</label>
+            <input type="text" id="fullname" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" required>
+
+            <label>Choose Plan</label>
+            <select id="plan">
+                <option value="">Select Option---</option>
+                <option value="silver">Silver - #5000</option>
+                <option value="gold">Gold - #10000</option>
+                <option value="platinum">Platinum - #15000</option>
+            </select>
+
+            <button type="submit">Join Now</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span>Mama Joy Cuisine. All rights reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
